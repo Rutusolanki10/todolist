@@ -1,0 +1,136 @@
+/* BODY BACKGROUND */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2, #6a11cb);
+    background-size: 300% 300%;
+    animation: bgMove 10s ease infinite;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* BACKGROUND ANIMATION */
+@keyframes bgMove {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+/* MAIN CARD */
+.container {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(15px);
+    padding: 35px;
+    border-radius: 18px;
+    width: 400px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+.CONTAINER h1{
+    color: #031a37;
+}
+
+.container:hover {
+    transform: translateY(-5px);
+}
+
+/* TITLE */
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+     color: #a7c0e2;
+    letter-spacing: 1px;
+}
+
+/* INPUT SECTION */
+.input-box {
+    display: flex;
+    gap: 10px;
+}
+
+/* INPUT */
+input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+}
+
+/* ADD BUTTON */
+.input-box button {
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+    color: white;
+    border: none;
+    padding: 12px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.input-box button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* LIST */
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+/* LIST ITEM */
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    transition: 0.2s;
+}
+
+li:hover {
+    transform: scale(1.02);
+}
+
+/* TEXT */
+li span {
+    flex: 1;
+}
+
+/* BUTTONS */
+li button {
+    margin-left: 8px;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* EDIT BUTTON */
+.edit {
+    background: linear-gradient(45deg, #f7971e, #ffd200);
+    color: white;
+}
+
+.edit:hover {
+    transform: scale(1.1);
+}
+
+/* DELETE BUTTON */
+.delete {
+    background: linear-gradient(45deg, #ff416c, #ff4b2b);
+    color: white;
+}
+
+.delete:hover {
+    transform: scale(1.1);
+}
